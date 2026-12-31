@@ -8,4 +8,6 @@ In BUDOSTACK, type `STORE`, select a game with the arrow keys and press Enter to
 
 [BOMBTAG 1.006](store/bombtag/dist/BOMBTAG.zip) supports local two-player split screen (Enter) and 2-4 players on a LAN, one per computer. Press H to host or J to find a host on BUDOSTACK 0.872 or newer. Press Enter to join or type an IPv4 address. After three minutes the highest health wins. Tied leaders score nothing. The host presses Enter to start. Allow UDP port 19871.
 
+[RALLY 1.004](store/rally/dist/RALLY.zip) supports local split screen and LAN racing for two to four drivers. Select a track and season, then press H to host. Press J to find a host on BUDOSTACK 0.872 or type its IPv4 address. Allow UDP 19873. The host presses Enter to start.
+
 The [STORE index](dist/STORE.TXT) lists the preview packages. Each ZIP under `store` includes the executable, editable CODE source, controls, copyright notice and provenance. Back up your edits before updating or removing a game.
