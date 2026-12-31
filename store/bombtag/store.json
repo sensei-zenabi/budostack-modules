@@ -1,7 +1,7 @@
 {
-  "version": 1004,
+  "version": 1005,
   "category": "Game",
-  "description": "Two-player cavern duel with grappling ropes, destructible rock and flowing water. Use BUDOSTACK 0.853+ for P31 graphics.",
-  "runtime_abi": 22,
+  "description": "Local split-screen duel or 2-4 players on LAN. Blast through rock, swing on ropes and survive flowing water. H hosts, J joins.",
+  "runtime_abi": 23,
   "status": "preview"
 }
