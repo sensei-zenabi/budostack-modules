@@ -1,7 +1,7 @@
 {
-  "version": 1003,
+  "version": 1004,
   "category": "Game",
-  "description": "Two-player split-screen rally. Race on gravel, tarmac and snow, build tracks and tune both cars. Use BUDOSTACK 0.853+ for P31 graphics.",
+  "description": "Two-player split screen or 2-4 drivers on LAN. Race three laps on gravel, tarmac or snow. H hosts and J finds a host.",
   "runtime_abi": 23,
   "status": "preview"
 }
