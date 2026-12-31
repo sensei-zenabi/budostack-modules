@@ -1,7 +1,7 @@
 {
-  "version": 1005,
+  "version": 1006,
   "category": "Game",
-  "description": "Local split-screen duel or 2-4 players on LAN. Blast through rock, swing on ropes and survive flowing water. H hosts, J joins.",
+  "description": "Local split-screen duel or 2-4 players on LAN. Three-minute rounds. H hosts, J finds a host or accepts an IPv4 address.",
   "runtime_abi": 23,
   "status": "preview"
 }
