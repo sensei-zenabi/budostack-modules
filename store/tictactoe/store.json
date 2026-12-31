@@ -1,7 +1,7 @@
 {
-  "version": 1000,
+  "version": 1001,
   "category": "Game",
-  "description": "Two-player five in a row on a scrolling 41x41 board. Use the radar to jump across the field. Play with a shared mouse or keyboard.",
-  "runtime_abi": 22,
+  "description": "Five in a row on a scrolling 41x41 board. Two local players or 2-3 on LAN. H hosts, J finds a host. X, O and Z take turns.",
+  "runtime_abi": 27,
   "status": "preview"
 }

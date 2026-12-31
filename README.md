@@ -2,7 +2,7 @@
 
 In BUDOSTACK, type `STORE`, select a game with the arrow keys and press Enter to install. Press Esc to return to the prompt.
 
-To play TICTACTOE, type `C:\MODULES\TICTACTOE\TICTACTOE.BEX`.
+[TICTACTOE 1.001](store/tictactoe/dist/TICTACTOE.zip) supports local two-player play and LAN matches for two or three players on BUDOSTACK 0.872. Run `C:\MODULES\TICTACTOE\TICTACTOE.BEX`. Press H to host or J to find a host, then Enter to join. The host presses Enter to start. Allow UDP 19872.
 
 [RELAY 1.000](store/relay/dist/RELAY.zip) runs on 0.868 and appears in STORE from 0.869. In the RELAY folder, run `RELAY` for solo, `RELAY HOST` to host, or `RELAY 192.168.1.20` with the host's address to join. Press H for controls.
 
