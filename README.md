@@ -6,4 +6,6 @@ To play TICTACTOE, type `C:\MODULES\TICTACTOE\TICTACTOE.BEX`.
 
 [RELAY 1.000](store/relay/dist/RELAY.zip) runs on 0.868 and appears in STORE from 0.869. In the RELAY folder, run `RELAY` for solo, `RELAY HOST` to host, or `RELAY 192.168.1.20` with the host's address to join. Press H for controls.
 
+[BOMBTAG 1.005](store/bombtag/dist/BOMBTAG.zip) supports local two-player split screen (Enter) and 2-4 players on a LAN, one per computer. Press H to host or J to join by IPv4 address. The host presses Enter to start. Allow UDP port 19871.
+
 The [STORE index](dist/STORE.TXT) lists the preview packages. Each ZIP under `store` includes the executable, editable CODE source, controls, copyright notice and provenance. Back up your edits before updating or removing a game.
