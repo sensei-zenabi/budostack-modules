@@ -1,0 +1,2 @@
+*.zip binary
+dist/STORE.TXT text eol=lf

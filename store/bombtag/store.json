@@ -1,0 +1,7 @@
+{
+  "version": 1004,
+  "category": "Game",
+  "description": "Two-player cavern duel with grappling ropes, destructible rock and flowing water. Use BUDOSTACK 0.853+ for P31 graphics.",
+  "runtime_abi": 22,
+  "status": "preview"
+}

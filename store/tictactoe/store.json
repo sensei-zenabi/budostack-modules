@@ -1,0 +1,7 @@
+{
+  "version": 1000,
+  "category": "Game",
+  "description": "Two-player five in a row on a scrolling 41x41 board. Use the radar to jump across the field. Play with a shared mouse or keyboard.",
+  "runtime_abi": 22,
+  "status": "preview"
+}
