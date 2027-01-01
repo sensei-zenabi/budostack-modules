@@ -1,6 +1,8 @@
 # BUDOSTACK modules
 
-In BUDOSTACK, type `STORE`, select a game with the arrow keys and press Enter to install. Press Esc to return to the prompt.
+In BUDOSTACK, type `STORE`, select a module with the arrow keys and press Enter to install. Press Esc to return to the prompt.
+
+[CALENDAR 1.000](store/calendar/dist/CALENDAR.zip) requires BUDOSTACK 0.880 or later. Run `C:\MODULES\CALENDAR\CALENDAR.BEX` to use the module. It shares the built-in calendar’s notes. F9 opens help and Q exits.
 
 [TICTACTOE 1.001](store/tictactoe/dist/TICTACTOE.zip) supports local two-player play and LAN matches for two or three players on BUDOSTACK 0.872. Run `C:\MODULES\TICTACTOE\TICTACTOE.BEX`. Press H to host or J to find a host, then Enter to join. The host presses Enter to start. Allow UDP 19872.
 
@@ -10,4 +12,4 @@ In BUDOSTACK, type `STORE`, select a game with the arrow keys and press Enter to
 
 [RALLY 1.004](store/rally/dist/RALLY.zip) supports local split screen and LAN racing for two to four drivers. Select a track and season, then press H to host. Press J to find a host on BUDOSTACK 0.872 or type its IPv4 address. Allow UDP 19873. The host presses Enter to start.
 
-The [STORE index](dist/STORE.TXT) lists the preview packages. Each ZIP under `store` includes the executable, editable CODE source, controls, copyright notice and provenance. Back up your edits before updating or removing a game.
+The [STORE index](dist/STORE.TXT) lists the preview packages. Each ZIP under `store` includes the executable, editable CODE source, controls, copyright notice and provenance. Back up your edits before updating or removing a module.

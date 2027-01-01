@@ -1,0 +1,7 @@
+{
+  "version": 1000,
+  "category": "Productivity",
+  "description": "Personal calendar with month and week views, searchable remarks, tags, CAL databases and text exchange. Requires CODE runtime ABI 28.",
+  "runtime_abi": 28,
+  "status": "preview"
+}
