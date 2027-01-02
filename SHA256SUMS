@@ -1,4 +1,4 @@
-d6fc09a6f7fea22e6c7478e3ac4f66edf4ffb4059ca0f72bd1cae1769320f368  dist/STORE.TXT
+13abd2c0e6fe9d9ac41fd4e9657a4f46f788d1d46ad4e02802fbfefabb07f4b8  dist/STORE.TXT
 7b3a77a2a0e710ccea7ece1debee4f76eea43cb1472b2d93cd4d93ca1e1ab4e5  store/bombtag/dist/BOMBTAG.zip
 1af13acb29aa58b2d87c3f805f4abf520232362a62053c151984e1b4210ea02a  store/budo/dist/BUDO.zip
 dbddc8a61fe09f78150d5d8f0ee7c026f93273d682fbc90289399151b5044266  store/calendar/dist/CALENDAR.zip
@@ -6,3 +6,4 @@ dbddc8a61fe09f78150d5d8f0ee7c026f93273d682fbc90289399151b5044266  store/calendar
 ecda17703811e46d92a2d2f4a30f3fd1a9de99a09a07f19d2dcc3d58a0d4e3f2  store/rally/dist/RALLY.zip
 e5998696ddd10afd5c488fccf785670c0039ec9147962ae85e12b6985219f70e  store/relay/dist/RELAY.zip
 257de088ac4ba6c9ae606ea1922d6c99cd7a7f3565848958a34de692711b99d9  store/tictactoe/dist/TICTACTOE.zip
+31eba2b5822b3bddb9805a6d4043c6d5e1dfbdc91b2e98a45b4dc1258423e6f0  store/write/dist/WRITE.zip

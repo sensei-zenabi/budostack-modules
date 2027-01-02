@@ -1,0 +1,7 @@
+{
+  "version": 1000,
+  "category": "Productivity",
+  "description": "Paper document editor with styles, diagrams and TXT and RTF export. Run WRITE from any folder after installation. Requires CODE runtime ABI 29.",
+  "runtime_abi": 29,
+  "status": "preview"
+}

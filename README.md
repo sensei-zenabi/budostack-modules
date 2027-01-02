@@ -2,7 +2,9 @@
 
 In BUDOSTACK, type `STORE`, select a module with the arrow keys and press Enter to install. Press Esc to return to the prompt.
 
-[CALENDAR 1.000](store/calendar/dist/CALENDAR.zip) requires BUDOSTACK 0.880 or later. Run `C:\MODULES\CALENDAR\CALENDAR.BEX` to use the module. It shares the built-in calendar’s notes. F9 opens help and Q exits.
+[WRITE 1.000](store/write/dist/WRITE.zip) requires BUDOSTACK 0.881 or later. After installation, type `WRITE` from any folder or `WRITE "My book.PPR"` to edit a document. F7 saves, F9 opens help and Alt+X exits. Save as PPR to preserve formatting.
+
+[CALENDAR 1.000](store/calendar/dist/CALENDAR.zip) requires BUDOSTACK 0.880 or later. On 0.881 or later, type `CALENDAR` from any folder. On 0.880, run `C:\MODULES\CALENDAR\CALENDAR.BEX`. Existing calendar notes are preserved. F9 opens help and Q exits.
 
 [TICTACTOE 1.001](store/tictactoe/dist/TICTACTOE.zip) supports local two-player play and LAN matches for two or three players on BUDOSTACK 0.872. Run `C:\MODULES\TICTACTOE\TICTACTOE.BEX`. Press H to host or J to find a host, then Enter to join. The host presses Enter to start. Allow UDP 19872.
 
